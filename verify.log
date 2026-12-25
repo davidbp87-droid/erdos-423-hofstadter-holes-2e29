@@ -1,0 +1,6 @@
+OK literal<=4000, list-sieve<=2^22, census holes=13260 H(2^29)=13260 odd=144 last_odd=506550271 max_spacing=1225472 runs=[(12, 13), (26, 28), (38, 39), (52, 53), (55, 56), (63, 64), (159, 160), (289, 290), (317, 318), (337, 338), (394, 395)]
+sha256_holes_2e29_comma_joined a635b94a4c3d280523f7847a364bbb1325659fbd880ddf29efdae3ae2d76ce02
+negative control correctly rejected: extra hole
+negative control correctly rejected: dropped hole
+negative control correctly rejected: shifted hole
+ALL CHECKS PASSED

@@ -1,0 +1,45 @@
+runs_of_holes_len>=2: [12..13] [26..28] [38..39] [52..53] [55..56] [63..64] [159..160] [289..290] [317..318] [337..338] [394..395]
+checkpoint 2^10 X=1024 H=143 terms=881
+
+checkpoint 2^11 X=2048 H=183 terms=1865
+
+checkpoint 2^12 X=4096 H=238 terms=3858
+
+checkpoint 2^13 X=8192 H=298 terms=7894
+
+checkpoint 2^14 X=16384 H=371 terms=16013
+
+checkpoint 2^15 X=32768 H=461 terms=32307
+
+checkpoint 2^16 X=65536 H=555 terms=64981
+
+checkpoint 2^17 X=131072 H=689 terms=130383
+
+checkpoint 2^18 X=262144 H=849 terms=261295
+
+checkpoint 2^19 X=524288 H=1059 terms=523229
+
+checkpoint 2^20 X=1048576 H=1308 terms=1047268
+
+checkpoint 2^21 X=2097152 H=1637 terms=2095515
+
+checkpoint 2^22 X=4194304 H=2056 terms=4192248
+
+checkpoint 2^23 X=8388608 H=2610 terms=8385998
+
+checkpoint 2^24 X=16777216 H=3326 terms=16773890
+
+checkpoint 2^25 X=33554432 H=4302 terms=33550130
+
+checkpoint 2^26 X=67108864 H=5595 terms=67103269
+
+checkpoint 2^27 X=134217728 H=7423 terms=134210305
+
+checkpoint 2^28 X=268435456 H=9965 terms=268425491
+
+checkpoint 2^29 X=536870912 H=13260 terms=536857652
+
+X=2^29=536870912 H=13260 terms=536857652 marks=5069347925 odd_holes=144 last_odd=506550271
+max_hole_spacing=1225472 between 427046912 and 428272384
+power_of_two_holes: 4 64 128 4096
+X_is_term=1 wall_seconds=72.078
