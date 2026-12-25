@@ -33,6 +33,3 @@ reviewed.
 
 David Balsa <davidbp87@gmail.com>
 
-Note (2026-12-25): repository creation was blocked by GitHub anti-burst
-rate limiting; the package is complete locally and the URL above is the
-intended repository name once creation is retried.
