@@ -1,5 +1,8 @@
 Subject: Erdős Problem #423 — PARTIAL — exact Hofstadter-sequence census to 2^29
 
+> **Correction / citation update (2026-12-26).** This is **not an extension** (submission gb7cot): 6anvxn already covered the omitted values below 2^42. Any wording below claiming to extend the frontier is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Dear Erdős Problem a Day team,
 
 I submit a finite partial result on Erdős Problem #423. The problem

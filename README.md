@@ -1,5 +1,8 @@
 # Erdős Problem #423 — exact census of the Hofstadter consecutive-sum sequence to 2^29
 
+> **Correction / citation update (2026-12-26).** This is **not an extension** (submission gb7cot): 6anvxn already covered the omitted values below 2^42. Any wording below claiming to extend the frontier is withdrawn. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Status: PARTIAL (finite census). The problem remains open. This is not a
 complete solution and claims no prize** (no Erdős prize is listed for #423 on
 erdosproblems.com / the erdosproblemaday board, checked 2026-12-25).
@@ -52,7 +55,7 @@ Further exact finite facts through 2^29:
   A118166 implies terms were known to ≈1.67×10⁶ by 2011.
 - erdosproblemaday report/423 (2026-07-28): exact through 2^25, H=4,302,
   hole-list SHA-256 `37b6b4d4…2264`, all hole runs classified. We reproduce
-  this frontier exactly (see Verification) and extend it 16×.
+  this frontier exactly (see Verification) and reproduce it (not an extension; see correction above).
 - Zenodo/DataCite and Dec-2026 claim searches by problem number: no census
   beyond 2^25 and no resolution of the asymptotic found (Dec-2026 Lean work
   formalises the known Bolan–Tang infinite-complement variant only).
